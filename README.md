@@ -201,19 +201,35 @@ Set both to the address of the machine running the macOS master, then rebuild.
 
 ### 3. For scene mode 4 only — fetch the horse mesh
 
-`horse.obj` is **not included** in this repository. It is a third-party scan
-and is not ours to redistribute. Scene modes 1–3 do not need it.
+`horse.obj` is **not included** in this repository. It is a third-party scan,
+redistributable for noncommercial use only and still copyrighted by its
+creators, so it is not ours to ship alongside a book. Scene modes 1–3 do not
+need it.
 
-Download **horse.ply** from the Large Geometric Models Archive at the Georgia
-Institute of Technology:
+**Where it comes from.** The Large Geometric Models Archive at the Georgia
+Institute of Technology (Greg Turk and Brendan Mullins); the mesh was
+assembled from multiple range images by Cyberware, Inc. The model's page is:
 
-> https://www.cc.gatech.edu/projects/large_models/
+> https://sites.cc.gatech.edu/projects/large_models/horse.html
 
-Convert it to Wavefront OBJ (MeshLab, `assimp export`, or Open3D will all do
-it), name the result `horse.obj`, and drop it into `RayTracingCS660/`. Because
-the Xcode project uses a synchronized folder group, that is the whole
-procedure — there is no "Add Files to project" step; Xcode picks it up and
-bundles it on the next build.
+⚠️ As of December 2026 the archive's own download links are broken — they
+still point at `www-static.cc.gatech.edu`, a host that no longer resolves.
+The page itself has moved to `sites.cc.gatech.edu`.
+
+**A working mirror.** Princeton's Suggestive Contour gallery hosts the same
+model and credits the Georgia Tech archive as its source:
+
+> https://gfx.cs.princeton.edu/proj/sugcon/models/horse.ply
+
+Note it reports **96,964** polygons against the archive's 96,966 — two
+degenerate faces dropped somewhere in the re-export. It renders identically;
+only the number differs from the one quoted in the book.
+
+**What to do with it.** Convert the `.ply` to Wavefront OBJ (MeshLab,
+`assimp export`, or Open3D all do it), name the result `horse.obj`, and drop
+it into `RayTracingCS660/`. Because the Xcode project uses a synchronized
+folder group, that is the whole procedure — there is no "Add Files to project"
+step; Xcode picks it up and bundles it on the next build.
 
 > ⚠️ **The failure is silent.** If `horse.obj` is absent, the loader reads a
 > nil string, iterates zero lines, and adds zero triangles. Mode 4 then renders
@@ -262,7 +278,7 @@ composite.
 | Asset | Origin | Bundled |
 |-------|--------|---------|
 | `earth_map.raw` | derived from NASA Blue Marble (`world.topo.bathy.200402.3x5400x2700.jpg`), NASA Earth Observatory | yes |
-| `horse.obj` | Large Geometric Models Archive, Georgia Institute of Technology (Greg Turk); assembled from range images by Cyberware, Inc. | **no — fetch it yourself** |
+| `horse.obj` | Large Geometric Models Archive, Georgia Institute of Technology (Greg Turk, Brendan Mullins); assembled from range images by Cyberware, Inc. Noncommercial use; copyright retained by its creators | **no — fetch it yourself** |
 | Cornell Box geometry and reflectance | Cornell University Program of Computer Graphics | geometry in source |
 
 ---

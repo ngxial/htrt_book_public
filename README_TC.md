@@ -192,18 +192,31 @@ for i in 1 2 3 4; do ./cornell_jetson > worker_$i.log 2>&1 & done
 
 ### 3. 只有場景模式 4 需要——自行取得馬的網格
 
-`horse.obj` **不包含在本 repo 內**。它是第三方的掃描資料，我們沒有再散布的
-立場。場景模式 1–3 不需要它。
+`horse.obj` **不包含在本 repo 內**。它是第三方的掃描資料，僅可用於非商業用途，
+著作權仍歸其創作者所有，因此不適合隨一本書散布。場景模式 1–3 不需要它。
 
-請到 Georgia Institute of Technology 的 Large Geometric Models Archive
-下載 **horse.ply**：
+**出處。** Georgia Institute of Technology 的 Large Geometric Models Archive
+（Greg Turk 與 Brendan Mullins 維護）；該網格由 Cyberware, Inc. 以多張
+range image 組成。模型頁面：
 
-> https://www.cc.gatech.edu/projects/large_models/
+> https://sites.cc.gatech.edu/projects/large_models/horse.html
 
-用 MeshLab、`assimp export` 或 Open3D 轉成 Wavefront OBJ，命名為
-`horse.obj`，放進 `RayTracingCS660/` 即可。由於這個 Xcode 專案採用同步資料夾
-群組，**這就是全部的步驟**——不需要「Add Files to project」那一道手續，
-Xcode 下次建置時會自動收錄並打包。
+⚠️ 截至 2026 年 12 月，**該 archive 自己的下載連結是壞的**——頁面上仍指向
+`www-static.cc.gatech.edu`，而那個主機已無法解析。頁面本身已搬到
+`sites.cc.gatech.edu`。
+
+**可用的鏡像。** Princeton 的 Suggestive Contour gallery 存有同一個模型，
+並註明來源為 Georgia Tech 的 archive：
+
+> https://gfx.cs.princeton.edu/proj/sugcon/models/horse.ply
+
+★ 它標示的是 **96,964** 個面，與 archive 的 96,966 差 2——應是再匯出時少了
+兩個退化面。算圖結果相同，只是數字與書上引用的不一致。
+
+**取得之後。** 用 MeshLab、`assimp export` 或 Open3D 把 `.ply` 轉成
+Wavefront OBJ，命名為 `horse.obj`，放進 `RayTracingCS660/` 即可。由於這個
+Xcode 專案採用同步資料夾群組，**這就是全部的步驟**——不需要
+「Add Files to project」那一道手續，Xcode 下次建置時會自動收錄並打包。
 
 > ⚠️ **失敗是靜默的。** 若 `horse.obj` 不存在，載入器讀到的是 nil 字串，
 > 迭代 0 行，加入 0 個三角形。模式 4 接著會算出一個正確但**沒有馬**的
@@ -249,7 +262,7 @@ Xcode 下次建置時會自動收錄並打包。
 | 素材 | 出處 | 是否隨 repo 散布 |
 |------|------|-----------------|
 | `earth_map.raw` | 衍生自 NASA Blue Marble（`world.topo.bathy.200402.3x5400x2700.jpg`），NASA Earth Observatory | 是 |
-| `horse.obj` | Large Geometric Models Archive，Georgia Institute of Technology（Greg Turk）；原始掃描由 Cyberware, Inc. 以多張 range image 組成 | **否——請自行取得** |
+| `horse.obj` | Large Geometric Models Archive，Georgia Institute of Technology（Greg Turk、Brendan Mullins）；原始掃描由 Cyberware, Inc. 以多張 range image 組成。僅限非商業用途，著作權歸創作者 | **否——請自行取得** |
 | Cornell Box 幾何與反射率資料 | Cornell University Program of Computer Graphics | 幾何資料寫在原始碼內 |
 
 ---

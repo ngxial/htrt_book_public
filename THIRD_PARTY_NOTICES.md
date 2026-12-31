@@ -64,18 +64,26 @@ Source: https://visibleearth.nasa.gov/collection/1484/blue-marble
 ### Horse mesh — NOT redistributed here
 
 `horse.obj` is referenced by scene mode 4 but is **deliberately not included**
-in this repository. It is a third-party scan distributed for research and
-academic use, and redistributing it alongside a commercial book is not
-something we are in a position to do.
+in this repository.
 
 The mesh — 96,966 triangles, 48,485 vertices — comes from the Large Geometric
 Models Archive at the Georgia Institute of Technology, maintained by Greg Turk
 and Brendan Mullins. It was assembled from multiple range images by
 Cyberware, Inc.
 
-Source: https://www.cc.gatech.edu/projects/large_models/
+Source: https://sites.cc.gatech.edu/projects/large_models/horse.html
 
-See the README for how to fetch and place it. Scene modes 1–3 do not need it.
+The archive's own pages state no terms of use. Princeton's Suggestive Contour
+gallery, which mirrors the same models and credits this archive as its source,
+describes them as "believed redistributable for research and noncommercial use,
+but they remain copyrighted by their creators"
+(https://gfx.cs.princeton.edu/proj/sugcon/models/). Shipping the mesh with the
+companion code of a commercial book is not something that covers, so it is left
+out and readers fetch it themselves.
+
+See the README for where to get it and how to place it — and note that the
+archive's own download links are currently broken. Scene modes 1–3 do not
+need the mesh at all.
 
 ### Cornell Box
 Geometry and reflectance data originate with the Cornell University Program of
