@@ -1,0 +1,16 @@
+// Copyright (c) 2026 Ray Chang. Licensed under the MIT License.
+// Companion code for "Heterogeneous Distributed Ray Tracing"
+// https://github.com/ngxial/htrt_book_public
+
+//
+//  Task.m
+//  RayTracingCS660
+//
+//  Created by ngxial on 2025/11/27.
+//
+
+#import <Foundation/Foundation.h>
+#import "Task.h"
+
+@implementation Task
+@end

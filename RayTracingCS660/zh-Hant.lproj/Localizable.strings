@@ -1,0 +1,96 @@
+/* ============================================================
+   Localizable.strings (Traditional Chinese / 繁體中文)
+   異質分散式 Ray Tracing
+   Copyright (c) 2026 Ray Chang. MIT License.
+
+   A-11 (2026-12-01): 16 keys used by the code were missing from this
+   file, so NSLocalizedString fell back to printing the key name and
+   silently dropped every argument -- including three error descriptions.
+   Four more keys were present but their format specifiers did not match
+   the arguments at the call site, printing stack garbage. All of the
+   call sites were correct and are untouched; only this file and its
+   English counterpart changed. Keep the two files' specifier lists
+   identical to each other AND to the call site.
+   ============================================================ */
+
+/* Metal Setup */
+"METAL_LIB_LOAD_FAILED"     = "[Metal] 無法載入預設 Metal 函式庫。";
+"METAL_KERNEL_NOT_FOUND"    = "[Metal] 在函式庫中找不到 Kernel 函式。";
+"METAL_PIPELINE_FAILED"     = "[Metal] 建立 Compute Pipeline 失敗：%@";
+"METAL_KERNEL_READY"        = "[Metal] Compute Pipeline 已就緒。";
+
+/* Earth Texture */
+"EARTH_TEX_SIZE_MISMATCH"   = "[Metal] 地球紋理大小不符：收到 %lu bytes，預期 %lu bytes。";
+"EARTH_TEX_LOADED"          = "[Metal] 地球紋理載入成功：%lu bytes。";
+"EARTH_TEX_LOAD_FAILED"     = "[Metal] 地球紋理載入失敗。";
+
+/* HTTP Asset Server (A-11: 三個 key 新增) */
+"HTTP_SERVER_STARTED"       = "[HTTP] Asset Server 已啟動於 Port %@，目錄：%@";
+"HTTP_START_FAILED"         = "[HTTP] Asset Server 啟動失敗：%@";
+"HTTP_SERVER_STOPPED"       = "[HTTP] Asset Server 已停止。";
+
+/* Network Server */
+"NET_SERVER_STARTED"        = "[Server] TCP Server 已在 Port %d 啟動。";
+"NET_SERVER_START_FAILED"   = "[Server] TCP Server 啟動失敗。";
+"NET_PACKET_SENT"           = "[Net] Binary 封包已送出（Type: %u，長度: %lu bytes）。";
+/* A-11: 以下四個 key 新增 */
+"NET_WORKER_CONNECTED"      = "[Net] 新 Worker 連線，目前共 %lu 台。";
+"NET_WORKER_DISCONNECTED"   = "[Net] Worker 已斷線，剩餘 %d 台。";
+"NET_BROADCAST"             = "[Net] 廣播訊息給 %lu 台 Worker。";
+"NET_SOCKET_WRITE_ERROR"    = "[Net] Socket 寫入中斷：%@";
+
+/* Worker Connection */
+"WORKER_CONNECTED_IP"       = "[Worker] Worker %d 已連線，Server IP：%@";
+"WORKER_CONNECTED"          = "[Worker] Worker 已連線。";   /* 目前無人使用，保留 */
+"WORKER_DISCONNECTED"       = "[Worker] Worker 已斷線。";
+"WORKER_TILE_DISPATCH"      = "[Worker] 開始對 Worker %d 派發 Tile 任務。";
+"WORKER_SYNC_HTTP"          = "[Worker] Worker %d 收到 HTTP 同步指令。";
+"WORKER_SYNC_SCENE_SENT"    = "[Worker] Mode %d：已發送 SYNC_SCENE 給 Worker %d。";
+"WORKER_PACKET_SIZE_ERROR"  = "[Worker] 封包大小錯誤：預期 %d bytes，收到 %lu bytes。";
+"WORKER_HTTP_SYNC_OK"       = "[Worker] HTTP 模型同步完成（%lu bytes）。";
+"WORKER_TILE_START"         = "[Worker] 開始渲染 Tile（%d, %d）。";
+
+/* Local Metal Worker */
+"LOCAL_WORKER_STARTED"      = "[LocalWorker] Metal GPU Worker 已啟動。";
+"LOCAL_WORKER_STOPPED"      = "[LocalWorker] Metal GPU Worker 已停止。";
+"LOCAL_WORKER_CONNECTING"   = "[LocalWorker] 嘗試連線至 Server...";
+"LOCAL_WORKER_CONNECTED"    = "[LocalWorker] 連線成功。";
+"LOCAL_WORKER_TASK_DONE"    = "[LocalWorker] 任務 %d 完成並回傳至 Server。";
+
+/* Scene / BVH */
+"SCENE_BINARY_BUILT"        = "[Scene] SYNC_SCENE Binary 建立完成：%lu bytes。";
+/* A-11: 新增。五個計數原本全被丟棄 */
+"JSON_HEADER_INFO"          = "[Scene] Header：牆 %u、球 %u、三角形 %u、BVH 節點 %u、Primitive %u。";
+"CACHE_HIT"                 = "[Cache] 偵測到有效快取（%@），瞬間載入中...";
+"CACHE_MISS_BUILDING"       = "[Cache] 無快取，開始解析 OBJ 並構建 BVH...";
+"CACHE_SAVED"               = "[Cache] 馬模型 Binary 已快取：%@（%.2f MB）。";
+
+/* Render Progress */
+"RENDER_STARTED"            = "[Render] 路徑追蹤渲染開始。";
+/* A-11 修正：呼叫端傳 (long, NSString*, double, int, double) 共 5 個，
+   原本的 "Tile %d/%d ...（Worker %d，耗時 %.1f）" 只有 4 個且型別全錯 */
+"RENDER_TILE_PROGRESS"      = "[Render] Tile %02ld 完成（Worker %@，耗時 %.3f 秒；該 Worker 累計 %d 塊／%.2f 秒）。";
+
+/* Render Summary Report */
+"REPORT_HEADER"             = "==============================";
+/* A-11 修正：呼叫端只傳 2 個，原本的 "（SPP=%d）" 從來沒有對應參數 */
+"REPORT_ALL_DONE"           = "[完成] 全部 %ld 個 Tile 渲染完畢，總耗時 %.2f 秒。";
+"REPORT_DIVIDER"            = "------------------------------";
+/* A-11 修正：呼叫端只傳 3 個，原本的 "(x=%d,y=%d)" 從來沒有對應參數；
+   worker 欄位是 UTF8String，要用 %s 不是 %d */
+"REPORT_TILE_ROW"           = "  Tile %02ld | Worker %-20s | %.3f 秒";
+/* A-11 修正：個數對但第一個是 UTF8String，要用 %s */
+"REPORT_WORKER_ROW"         = "  Worker %-20s | %3ld 個 Tile | 總計 %.2f 秒 | 平均 %.3f 秒/Tile";
+"REPORT_TOTAL_TILES"        = "  總 Tile 數：%ld";
+"REPORT_TOTAL_TIME"         = "  總耗時：%.1f 秒";
+"REPORT_AVG_TILE"           = "  平均每 Tile：%.2f 秒";
+"REPORT_FOOTER"             = "==============================";   /* A-11: 新增 */
+
+/* OIDN Denoise (A-11: 以下七個 key 全部新增) */
+"OIDN_PROCESSING"           = "[OIDN] 開始 AI 降噪處理...";
+"OIDN_PFM_EXPORTED"         = "[OIDN] 已導出 PFM（已修正上下翻轉）。";
+"OIDN_PNG_SAVED"            = "[OIDN] 邊界平滑處理後的 PNG 已存至桌面。";
+"OIDN_NOT_FOUND"            = "[OIDN] 找不到 oidnDenoise，請確認安裝位置（Homebrew：brew install open-image-denoise）。";
+"OIDN_CMD"                  = "[OIDN] 執行降噪命令：%@ %@";
+"OIDN_DONE"                 = "[OIDN] 降噪與轉換完成。";
+"OIDN_LAUNCH_FAILED"        = "[OIDN] 啟動失敗：%@";

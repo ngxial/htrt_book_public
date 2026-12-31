@@ -1,0 +1,96 @@
+/* ============================================================
+   Localizable.strings (English)
+   Heterogeneous Distributed Ray Tracing
+   Copyright (c) 2026 Ray Chang. MIT License.
+
+   A-11 (2026-12-01): 16 keys used by the code were missing from this
+   file, so NSLocalizedString fell back to printing the key name and
+   silently dropped every argument -- including three error descriptions.
+   Four more keys were present but their format specifiers did not match
+   the arguments at the call site, printing stack garbage. All of the
+   call sites were correct and are untouched; only this file and its
+   Traditional Chinese counterpart changed. Keep the two files' specifier
+   lists identical to each other AND to the call site.
+   ============================================================ */
+
+/* Metal Setup */
+"METAL_LIB_LOAD_FAILED"     = "[Metal] Could not load the default Metal library.";
+"METAL_KERNEL_NOT_FOUND"    = "[Metal] Kernel function not found in the library.";
+"METAL_PIPELINE_FAILED"     = "[Metal] Failed to create compute pipeline: %@";
+"METAL_KERNEL_READY"        = "[Metal] Compute pipeline ready.";
+
+/* Earth Texture */
+"EARTH_TEX_SIZE_MISMATCH"   = "[Metal] Earth texture size mismatch: got %lu bytes, expected %lu bytes.";
+"EARTH_TEX_LOADED"          = "[Metal] Earth texture loaded: %lu bytes.";
+"EARTH_TEX_LOAD_FAILED"     = "[Metal] Earth texture failed to load.";
+
+/* HTTP Asset Server (A-11: three keys added) */
+"HTTP_SERVER_STARTED"       = "[HTTP] Asset server started on port %@, directory: %@";
+"HTTP_START_FAILED"         = "[HTTP] Asset server failed to start: %@";
+"HTTP_SERVER_STOPPED"       = "[HTTP] Asset server stopped.";
+
+/* Network Server */
+"NET_SERVER_STARTED"        = "[Server] TCP server started on port %d.";
+"NET_SERVER_START_FAILED"   = "[Server] TCP server failed to start.";
+"NET_PACKET_SENT"           = "[Net] Binary packet sent (type: %u, length: %lu bytes).";
+/* A-11: the following four keys added */
+"NET_WORKER_CONNECTED"      = "[Net] New worker connected, %lu total.";
+"NET_WORKER_DISCONNECTED"   = "[Net] Worker disconnected, %d remaining.";
+"NET_BROADCAST"             = "[Net] Broadcasting message to %lu workers.";
+"NET_SOCKET_WRITE_ERROR"    = "[Net] Socket write aborted: %@";
+
+/* Worker Connection */
+"WORKER_CONNECTED_IP"       = "[Worker] Worker %d connected, server IP: %@";
+"WORKER_CONNECTED"          = "[Worker] Worker connected.";   /* currently unused, kept */
+"WORKER_DISCONNECTED"       = "[Worker] Worker disconnected.";
+"WORKER_TILE_DISPATCH"      = "[Worker] Dispatching tile tasks to worker %d.";
+"WORKER_SYNC_HTTP"          = "[Worker] Worker %d received HTTP sync command.";
+"WORKER_SYNC_SCENE_SENT"    = "[Worker] Mode %d: SYNC_SCENE sent to worker %d.";
+"WORKER_PACKET_SIZE_ERROR"  = "[Worker] Packet size error: expected %d bytes, got %lu bytes.";
+"WORKER_HTTP_SYNC_OK"       = "[Worker] HTTP model sync complete (%lu bytes).";
+"WORKER_TILE_START"         = "[Worker] Rendering tile (%d, %d).";
+
+/* Local Metal Worker */
+"LOCAL_WORKER_STARTED"      = "[LocalWorker] Metal GPU worker started.";
+"LOCAL_WORKER_STOPPED"      = "[LocalWorker] Metal GPU worker stopped.";
+"LOCAL_WORKER_CONNECTING"   = "[LocalWorker] Connecting to server...";
+"LOCAL_WORKER_CONNECTED"    = "[LocalWorker] Connected.";
+"LOCAL_WORKER_TASK_DONE"    = "[LocalWorker] Task %d complete, returned to server.";
+
+/* Scene / BVH */
+"SCENE_BINARY_BUILT"        = "[Scene] SYNC_SCENE binary built: %lu bytes.";
+/* A-11: added. All five counts were being discarded */
+"JSON_HEADER_INFO"          = "[Scene] Header: walls=%u spheres=%u triangles=%u nodes=%u prims=%u.";
+"CACHE_HIT"                 = "[Cache] Valid cache found (%@), loading instantly...";
+"CACHE_MISS_BUILDING"       = "[Cache] No cache; parsing OBJ and building BVH...";
+"CACHE_SAVED"               = "[Cache] Horse model binary cached: %@ (%.2f MB).";
+
+/* Render Progress */
+"RENDER_STARTED"            = "[Render] Path tracing started.";
+/* A-11 fix: the call site passes (long, NSString*, double, int, double), five
+   arguments. The old "Tile %d/%d ... (Worker %d, %.1f sec)" had four, all mistyped */
+"RENDER_TILE_PROGRESS"      = "[Render] Tile %02ld complete (Worker %@, %.3f sec; this worker: %d tiles / %.2f sec).";
+
+/* Render Summary Report */
+"REPORT_HEADER"             = "==============================";
+/* A-11 fix: the call site passes only two arguments; the old "(SPP=%d)" never had one */
+"REPORT_ALL_DONE"           = "[Done] All %ld tiles rendered in %.2f sec.";
+"REPORT_DIVIDER"            = "------------------------------";
+/* A-11 fix: the call site passes only three arguments; the old "(x=%d,y=%d)" never had
+   any, and the worker field is a UTF8String, so it needs %s and not %d */
+"REPORT_TILE_ROW"           = "  Tile %02ld | Worker %-20s | %.3f sec";
+/* A-11 fix: right count, but the first argument is a UTF8String and needs %s */
+"REPORT_WORKER_ROW"         = "  Worker %-20s | %3ld tiles | Total %.2f sec | Avg %.3f sec/tile";
+"REPORT_TOTAL_TILES"        = "  Total tiles : %ld";
+"REPORT_TOTAL_TIME"         = "  Total time  : %.1f sec";
+"REPORT_AVG_TILE"           = "  Avg per tile: %.2f sec";
+"REPORT_FOOTER"             = "==============================";   /* A-11: added */
+
+/* OIDN Denoise (A-11: all seven keys added) */
+"OIDN_PROCESSING"           = "[OIDN] Starting AI denoise...";
+"OIDN_PFM_EXPORTED"         = "[OIDN] PFM exported (vertical flip corrected).";
+"OIDN_PNG_SAVED"            = "[OIDN] Edge-smoothed PNG saved to the desktop.";
+"OIDN_NOT_FOUND"            = "[OIDN] oidnDenoise not found; check the install path (Homebrew: brew install open-image-denoise).";
+"OIDN_CMD"                  = "[OIDN] Running denoise command: %@ %@";
+"OIDN_DONE"                 = "[OIDN] Denoise and conversion complete.";
+"OIDN_LAUNCH_FAILED"        = "[OIDN] Launch failed: %@";

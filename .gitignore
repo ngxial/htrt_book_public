@@ -1,0 +1,75 @@
+# ---------------------------------------------------------
+# Heterogeneous Distributed Ray Tracing
+# Companion source code for the book by Ray Chang, 2026.
+# ---------------------------------------------------------
+# --- macOS ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# --- Xcode: per-user state ---
+# Shared schemes live in *.xcodeproj/xcshareddata/xcschemes/ and ARE tracked.
+# Everything under xcuserdata is per-user: window layout, breakpoints, and
+# scheme order hints. Xcode recreates it on first open.
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+*.xcscmblueprint
+*.xccheckout
+
+# --- Xcode: build output ---
+build/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# --- Visual Studio / CUDA (Windows worker) ---
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.lib
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# --- Generated at run time ---
+# scene_cache.bin is what the Windows worker downloads from the server's
+# HTTP asset port; horse_scene.bin is the server's own BVH cache. Both are
+# derived from horse.obj, which IS tracked.
+scene_cache.bin
+horse_scene.bin
+
+# Render output and the denoiser's intermediates
+render_output.png
+input.pfm
+output.pfm
+
+# --- Python ---
+__pycache__/
+*.pyc
+# local helpers and backups (2026-12-10)
+*.bak
+*.bak.*
+*.orig
+.DS_Store
+**/.DS_Store
+stage_*.sh
+stage_*.log
+COMMIT_*.txt
+appendix_demo/_attic/
+
+# --- editor state with a machine-specific host (see README) ---
+.vscode/
