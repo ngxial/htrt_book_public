@@ -1,0 +1,63 @@
+[Win] Worker IP: 192.168.1.125
+Connecting to Server: 192.168.1.107
+Server Connected Successfully!
+[DEBUG] typ=1 len=681 head={"body":{"scene_data":"BgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+[DEBUG] typ=1 JSON parse OK
+[DEBUG] typ=1 cmd=SYNC_SCENE
+[DEBUG] SYNC_SCENE: reading scene_data...
+[DEBUG] b64 length=428
+[DEBUG] raw size=320
+[DEBUG] hdr: walls=6 spheres=0 nodes=0 prims=0
+[DEBUG] d_sc=0000000703A27800 err=no error
+[DEBUG] d_no=0000000703A27A00 err=no error
+[DEBUG] d_pr=0000000703A27C00 err=no error
+[Win] SYNC_SCENE OK: walls=6 total=320 bytes
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=13
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 13 start:
+[Stats] Tile 13 | Worker [192.168.1.125] | 0.505 s
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=26
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 26 start:
+[Stats] Tile 26 | Worker [192.168.1.125] | 0.325 s
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=27
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 27 start:
+[Stats] Tile 27 | Worker [192.168.1.125] | 0.344 s
+[DEBUG] typ=2 len=462 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=16
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 16 start:
+[Stats] Tile 16 | Worker [192.168.1.125] | 0.017 s
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=28
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 28 start:
+[Stats] Tile 28 | Worker [192.168.1.125] | 0.304 s
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=17
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 17 start:
+[Stats] Tile 17 | Worker [192.168.1.125] | 0.220 s
+[DEBUG] typ=2 len=464 head={"body":{"random_seed":12345,"scene_ver":"2026_P0_STABLE","u
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=47
+[DEBUG] ready=1 d_sc=0000000703A27800 d_no=0000000703A27A00 d_pr=0000000703A27C00
+Tile 47 start:
+[Stats] Tile 47 | Worker [192.168.1.125] | 0.016 s
+
+================ WORKER REPORT ================
+ Worker IP    : 192.168.1.125
+ Total tiles  : 7
+ Total time   : 1.73 s
+ Avg per tile : 0.247 s
+================================================

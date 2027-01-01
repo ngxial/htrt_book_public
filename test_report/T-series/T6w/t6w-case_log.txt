@@ -1,0 +1,29 @@
+Connecting to Server: 192.168.1.107
+Server Connected Successfully!
+Earth map loading..!
+Earth texture loaded.
+Earth map loaded Successfully!
+[DEBUG] typ=1 len=164 head={"body":{"command":"SYNC_SCENE_HTTP","url":"http:\/\/192.168
+[DEBUG] typ=1 JSON parse OK
+[DEBUG] typ=1 cmd=SYNC_SCENE_HTTP
+[Win] SYNC_SCENE_HTTP url=http://192.168.1.107:8090/horse_scene.bin
+[Win] Downloading: http://192.168.1.107:8090/horse_scene.bin
+[Win] Command: wget -q --connect-timeout=10 --read-timeout=30 --tries=3 -O scene_cache.bin http://192.168.1.107:8090/horse_scene.bin
+[Win] Download reported success but scene_cache.bin is 16 bytes (need at least 32). Working directory is where it would have been written.
+[DEBUG] typ=2 len=465 head={"body":{"random_seed":890284,"scene_ver":"2026_P0_STABLE","
+[DEBUG] typ=2 JSON parse OK
+[DEBUG] typ=2 task_id=12
+
+[Win] FATAL: task 12 arrived but the scene was never loaded.
+[Win] Refusing to return an all-zero tile: the server would record it as success.
+[Win] Disconnecting so the server can give this task to another worker.
+[Win] Fix the scene download first (see the download messages above), then restart.
+
+================ WORKER REPORT ================
+ Worker IP    : 192.168.1.125
+ Total tiles  : 0
+ Total time   : 0.00 s
+================================================
+[Win] Exiting 1: refused to render without a scene.
+
+D:\cuda\C

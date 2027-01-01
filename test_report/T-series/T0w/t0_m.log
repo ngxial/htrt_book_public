@@ -1,0 +1,289 @@
+ContentView: makeCoordinator called
+ContentView.Coordinator: Initialized with viewController: <MetalViewController: 0x7db1cf300>
+ContentView: makeNSView called
+MetalViewController class: MetalViewController
+ContentView makeNSView() Set drawable size to: 800.0 x 600.0
+[Metal] Compute Pipeline 已就緒。
+ContentView: MTKView delegate set to MetalViewController
+ContentView makeNSView() Get mtkView DrawableSize: width=800.000000, height=600.000000
+[HTTP] Asset Server 已啟動於 Port 8090，目錄：/tmp/rt_assets
+ContentView: updateNSView called
+[Server] TCP Server 已在 Port 8081 啟動。
+[Server] TCP Server 已在 Port 8081 啟動。
+CAMetalLayer ignoring invalid setDrawableSize width=inf height=inf
+[Cache] 無快取，開始解析 OBJ 並構建 BVH...
+
+--- BVH Integrity Check Start ---
+[WARN] Node 15: Tri 0 (v0) out of bounds! Axis 0: 347.166260 not in [353.541260, 356.625244]
+[WARN] Node 15: Tri 0 (v0) out of bounds! Axis 1: 5.409001 not in [93.250496, 95.343002]
+[WARN] Node 15: Tri 0 (v0) out of bounds! Axis 2: 105.181000 not in [54.089500, 55.820496]
+[WARN] Node 15: Tri 0 (v1) out of bounds! Axis 0: 347.386749 not in [353.541260, 356.625244]
+[WARN] Node 15: Tri 0 (v1) out of bounds! Axis 1: 5.373004 not in [93.250496, 95.343002]
+--- BVH Report: nodes:128413 leaves:64207 indexed_tris:96975/96966 errors:841433 ---
+[Cache] 馬模型 Binary 已快取：/tmp/rt_assets/horse_scene.bin（12.06 MB）。
+[LocalWorker] Metal GPU Worker 已啟動。
+[LocalWorker] 嘗試連線至 Server...
+[LocalWorker] 連線成功。
+[Net] 新 Worker 連線，目前共 1 台。
+[Worker] Worker 10 已連線，Server IP：192.168.1.107
+[Cache] 偵測到有效快取（/tmp/rt_assets/horse_scene.bin），瞬間載入中...
+[Net] Binary 封包已送出（Type: 1，長度: 164 bytes）。
+[Worker] Worker 10 收到 HTTP 同步指令。
+[Metal] 地球紋理載入成功：6291456 bytes。
+[Net] 新 Worker 連線，目前共 2 台。
+[Worker] Worker 12 已連線，Server IP：192.168.1.107
+[Cache] 偵測到有效快取（/tmp/rt_assets/horse_scene.bin），瞬間載入中...
+[Net] Binary 封包已送出（Type: 1，長度: 164 bytes）。
+[Worker] Worker 12 收到 HTTP 同步指令。
+[Worker] 開始對 Worker 10 派發 Tile 任務。
+[Net] Binary 封包已送出（Type: 2，長度: 460 bytes）。
+[Worker] 開始渲染 Tile（0, 0）。
+[LocalWorker] 任務 0 完成並回傳至 Server。
+[Render] Tile 00 完成（Worker 127.0.0.1 (Metal)，耗時 0.019 秒；該 Worker 累計 1 塊／0.02 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 461 bytes）。
+[Worker] 開始對 Worker 12 派發 Tile 任務。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（600, 0）。
+[LocalWorker] 任務 6 完成並回傳至 Server。
+[Render] Tile 06 完成（Worker 127.0.0.1 (Metal)，耗時 5.915 秒；該 Worker 累計 2 塊／5.93 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（200, 200）。
+[Render] Tile 12 完成（Worker 192.168.1.125，耗時 8.267 秒；該 Worker 累計 1 塊／8.27 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 463 bytes）。
+[Render] Tile 24 完成（Worker 192.168.1.125，耗時 0.036 秒；該 Worker 累計 2 塊／8.30 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 18 完成並回傳至 Server。
+[Render] Tile 18 完成（Worker 127.0.0.1 (Metal)，耗時 4.485 秒；該 Worker 累計 3 塊／10.42 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（400, 400）。
+[Render] Tile 30 完成（Worker 192.168.1.125，耗時 3.904 秒；該 Worker 累計 3 塊／12.21 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 36 完成並回傳至 Server。
+[Render] Tile 36 完成（Worker 127.0.0.1 (Metal)，耗時 4.709 秒；該 Worker 累計 4 塊／15.13 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Worker] 開始渲染 Tile（100, 0）。
+[Render] Tile 42 完成（Worker 192.168.1.125，耗時 3.870 秒；該 Worker 累計 4 塊／16.08 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Render] Tile 07 完成（Worker 192.168.1.125，耗時 0.082 秒；該 Worker 累計 5 塊／16.16 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 1 完成並回傳至 Server。
+[Render] Tile 01 完成（Worker 127.0.0.1 (Metal)，耗時 4.331 秒；該 Worker 累計 5 塊／19.46 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（300, 200）。
+[LocalWorker] 任務 19 完成並回傳至 Server。
+[Render] Tile 19 完成（Worker 127.0.0.1 (Metal)，耗時 4.838 秒；該 Worker 累計 6 塊／24.30 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 13 完成（Worker 192.168.1.125，耗時 7.956 秒；該 Worker 累計 6 塊／24.11 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 464 bytes）。
+[Render] Tile 31 完成（Worker 192.168.1.125，耗時 0.015 秒；該 Worker 累計 7 塊／24.13 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（100, 300）。
+[LocalWorker] 任務 25 完成並回傳至 Server。
+[Render] Tile 25 完成（Worker 127.0.0.1 (Metal)，耗時 4.310 秒；該 Worker 累計 7 塊／28.61 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 37 完成（Worker 192.168.1.125，耗時 4.579 秒；該 Worker 累計 8 塊／28.71 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Worker] 開始渲染 Tile（300, 500）。
+[LocalWorker] 任務 43 完成並回傳至 Server。
+[Render] Tile 43 完成（Worker 127.0.0.1 (Metal)，耗時 4.231 秒；該 Worker 累計 8 塊／32.84 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Render] Tile 02 完成（Worker 192.168.1.125，耗時 3.784 秒；該 Worker 累計 9 塊／32.49 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（0, 100）。
+[LocalWorker] 任務 8 完成並回傳至 Server。
+[Render] Tile 08 完成（Worker 127.0.0.1 (Metal)，耗時 3.010 秒；該 Worker 累計 9 塊／35.85 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（400, 200）。
+[LocalWorker] 任務 20 完成並回傳至 Server。
+[Render] Tile 20 完成（Worker 127.0.0.1 (Metal)，耗時 5.275 秒；該 Worker 累計 10 塊／41.12 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 464 bytes）。
+[Render] Tile 14 完成（Worker 192.168.1.125，耗時 7.879 秒；該 Worker 累計 10 塊／40.37 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 463 bytes）。
+[Render] Tile 32 完成（Worker 192.168.1.125，耗時 0.017 秒；該 Worker 累計 11 塊／40.39 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（200, 300）。
+[LocalWorker] 任務 26 完成並回傳至 Server。
+[Render] Tile 26 完成（Worker 127.0.0.1 (Metal)，耗時 4.485 秒；該 Worker 累計 11 塊／45.61 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 38 完成（Worker 192.168.1.125，耗時 3.452 秒；該 Worker 累計 12 塊／43.84 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Worker] 開始渲染 Tile（400, 500）。
+[LocalWorker] 任務 44 完成並回傳至 Server。
+[Render] Tile 44 完成（Worker 127.0.0.1 (Metal)，耗時 4.270 秒；該 Worker 累計 12 塊／49.88 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 464 bytes）。
+[Render] Tile 03 完成（Worker 192.168.1.125，耗時 5.416 秒；該 Worker 累計 13 塊／49.25 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 15 完成（Worker 192.168.1.125，耗時 0.016 秒；該 Worker 累計 14 塊／49.27 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（100, 100）。
+[LocalWorker] 任務 9 完成並回傳至 Server。
+[Render] Tile 09 完成（Worker 127.0.0.1 (Metal)，耗時 4.425 秒；該 Worker 累計 13 塊／54.30 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（300, 300）。
+[Render] Tile 21 完成（Worker 192.168.1.125，耗時 5.593 秒；該 Worker 累計 15 塊／54.86 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 27 完成並回傳至 Server。
+[Render] Tile 27 完成（Worker 127.0.0.1 (Metal)，耗時 4.515 秒；該 Worker 累計 14 塊／58.82 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 33 完成（Worker 192.168.1.125，耗時 3.468 秒；該 Worker 累計 16 塊／58.33 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（700, 400）。
+[LocalWorker] 任務 39 完成並回傳至 Server。
+[Render] Tile 39 完成（Worker 127.0.0.1 (Metal)，耗時 2.999 秒；該 Worker 累計 15 塊／61.82 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Worker] 開始渲染 Tile（400, 0）。
+[Render] Tile 45 完成（Worker 192.168.1.125，耗時 4.092 秒；該 Worker 累計 17 塊／62.42 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 4 完成並回傳至 Server。
+[Render] Tile 04 完成（Worker 127.0.0.1 (Metal)，耗時 5.538 秒；該 Worker 累計 16 塊／67.36 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 463 bytes）。
+[Render] Tile 10 完成（Worker 192.168.1.125，耗時 4.355 秒；該 Worker 累計 18 塊／66.78 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（0, 200）。
+[LocalWorker] 任務 16 完成並回傳至 Server。
+[Render] Tile 16 完成（Worker 127.0.0.1 (Metal)，耗時 3.018 秒；該 Worker 累計 17 塊／70.37 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（400, 300）。
+[Render] Tile 22 完成（Worker 192.168.1.125，耗時 4.802 秒；該 Worker 累計 19 塊／71.58 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 464 bytes）。
+[LocalWorker] 任務 28 完成並回傳至 Server。
+[Render] Tile 28 完成（Worker 127.0.0.1 (Metal)，耗時 4.640 秒；該 Worker 累計 18 塊／75.01 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 463 bytes）。
+[Worker] 開始渲染 Tile（0, 500）。
+[LocalWorker] 任務 40 完成並回傳至 Server。
+[Render] Tile 40 完成（Worker 127.0.0.1 (Metal)，耗時 3.017 秒；該 Worker 累計 19 塊／78.03 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 34 完成（Worker 192.168.1.125，耗時 4.083 秒；該 Worker 累計 20 塊／75.66 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 462 bytes）。
+[Worker] 開始渲染 Tile（600, 500）。
+[LocalWorker] 任務 46 完成並回傳至 Server。
+[Render] Tile 46 完成（Worker 127.0.0.1 (Metal)，耗時 4.151 秒；該 Worker 累計 20 塊／82.18 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（300, 100）。
+[Render] Tile 05 完成（Worker 192.168.1.125，耗時 7.878 秒；該 Worker 累計 21 塊／83.54 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[LocalWorker] 任務 11 完成並回傳至 Server。
+[Render] Tile 11 完成（Worker 127.0.0.1 (Metal)，耗時 4.977 秒；該 Worker 累計 21 塊／87.16 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 17 完成（Worker 192.168.1.125，耗時 3.587 秒；該 Worker 累計 22 塊／87.13 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（700, 200）。
+[LocalWorker] 任務 23 完成並回傳至 Server。
+[Render] Tile 23 完成（Worker 127.0.0.1 (Metal)，耗時 3.017 秒；該 Worker 累計 22 塊／90.18 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Worker] 開始渲染 Tile（300, 400）。
+[LocalWorker] 任務 35 完成並回傳至 Server。
+[Render] Tile 35 完成（Worker 127.0.0.1 (Metal)，耗時 4.461 秒；該 Worker 累計 23 塊／94.64 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 29 完成（Worker 192.168.1.125，耗時 4.806 秒；該 Worker 累計 23 塊／91.94 秒）。
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 47 完成（Worker 192.168.1.125，耗時 0.017 秒；該 Worker 累計 24 塊／91.95 秒）。
+[Server] Tile 41 dispatched again (pool empty, now 2 live holders, attempt 2) -- first result wins
+[Net] Binary 封包已送出（Type: 2，長度: 465 bytes）。
+[Render] Tile 41 完成（Worker 192.168.1.125，耗時 2.505 秒；該 Worker 累計 25 塊／94.46 秒）。
+==============================
+[完成] 全部 48 個 Tile 渲染完畢，總耗時 101.91 秒。
+------------------------------
+  Tile 00 | Worker 127.0.0.1 (Metal)    | 0.019 秒
+  Tile 06 | Worker 127.0.0.1 (Metal)    | 5.915 秒
+  Tile 12 | Worker 192.168.1.125        | 8.267 秒
+  Tile 24 | Worker 192.168.1.125        | 0.036 秒
+  Tile 18 | Worker 127.0.0.1 (Metal)    | 4.485 秒
+  Tile 30 | Worker 192.168.1.125        | 3.904 秒
+  Tile 36 | Worker 127.0.0.1 (Metal)    | 4.709 秒
+  Tile 42 | Worker 192.168.1.125        | 3.870 秒
+  Tile 07 | Worker 192.168.1.125        | 0.082 秒
+  Tile 01 | Worker 127.0.0.1 (Metal)    | 4.331 秒
+  Tile 19 | Worker 127.0.0.1 (Metal)    | 4.838 秒
+  Tile 13 | Worker 192.168.1.125        | 7.956 秒
+  Tile 31 | Worker 192.168.1.125        | 0.015 秒
+  Tile 25 | Worker 127.0.0.1 (Metal)    | 4.310 秒
+  Tile 37 | Worker 192.168.1.125        | 4.579 秒
+  Tile 43 | Worker 127.0.0.1 (Metal)    | 4.231 秒
+  Tile 02 | Worker 192.168.1.125        | 3.784 秒
+  Tile 08 | Worker 127.0.0.1 (Metal)    | 3.010 秒
+  Tile 20 | Worker 127.0.0.1 (Metal)    | 5.275 秒
+  Tile 14 | Worker 192.168.1.125        | 7.879 秒
+  Tile 32 | Worker 192.168.1.125        | 0.017 秒
+  Tile 26 | Worker 127.0.0.1 (Metal)    | 4.485 秒
+  Tile 38 | Worker 192.168.1.125        | 3.452 秒
+  Tile 44 | Worker 127.0.0.1 (Metal)    | 4.270 秒
+  Tile 03 | Worker 192.168.1.125        | 5.416 秒
+  Tile 15 | Worker 192.168.1.125        | 0.016 秒
+  Tile 09 | Worker 127.0.0.1 (Metal)    | 4.425 秒
+  Tile 21 | Worker 192.168.1.125        | 5.593 秒
+  Tile 27 | Worker 127.0.0.1 (Metal)    | 4.515 秒
+  Tile 33 | Worker 192.168.1.125        | 3.468 秒
+  Tile 39 | Worker 127.0.0.1 (Metal)    | 2.999 秒
+  Tile 45 | Worker 192.168.1.125        | 4.092 秒
+  Tile 04 | Worker 127.0.0.1 (Metal)    | 5.538 秒
+  Tile 10 | Worker 192.168.1.125        | 4.355 秒
+  Tile 16 | Worker 127.0.0.1 (Metal)    | 3.018 秒
+  Tile 22 | Worker 192.168.1.125        | 4.802 秒
+  Tile 28 | Worker 127.0.0.1 (Metal)    | 4.640 秒
+  Tile 40 | Worker 127.0.0.1 (Metal)    | 3.017 秒
+  Tile 34 | Worker 192.168.1.125        | 4.083 秒
+  Tile 46 | Worker 127.0.0.1 (Metal)    | 4.151 秒
+  Tile 05 | Worker 192.168.1.125        | 7.878 秒
+  Tile 11 | Worker 127.0.0.1 (Metal)    | 4.977 秒
+  Tile 17 | Worker 192.168.1.125        | 3.587 秒
+  Tile 23 | Worker 127.0.0.1 (Metal)    | 3.017 秒
+  Tile 35 | Worker 127.0.0.1 (Metal)    | 4.461 秒
+  Tile 29 | Worker 192.168.1.125        | 4.806 秒
+  Tile 47 | Worker 192.168.1.125        | 0.017 秒
+  Tile 41 | Worker 192.168.1.125        | 2.505 秒
+------------------------------
+  Worker 192.168.1.125        |  25 個 Tile | 總計 94.46 秒 | 平均 3.778 秒/Tile
+  Worker 127.0.0.1 (Metal)    |  23 個 Tile | 總計 94.64 秒 | 平均 4.115 秒/Tile
+------------------------------
+  總 Tile 數：48
+  總耗時：101.9 秒
+  平均每 Tile：2.12 秒
+==============================
+[OIDN] 邊界平滑處理後的 PNG 已存至桌面。
+[OIDN] 開始 AI 降噪處理...
+[OIDN] 已導出 PFM（已修正上下翻轉）。
+[OIDN] 執行降噪命令：/opt/homebrew/bin/oidnDenoise --hdr /Users/ngxial/Desktop/input.pfm -o /Users/ngxial/Desktop/output.pfm
+Initializing device
+  device=CPU, version=2.3.3, msec=16.5148
+Loading input
+Resolution: 800x600
+Initializing filter
+  filter=RT, msec=5.99033
+
+Denoising 0% 
+Denoising 3% 
+Denoising 7% 
+Denoising 11% 
+[Worker] 開始渲染 Tile（100, 500）。
+
+Denoising 14% 
+Denoising 18% 
+Denoising 22% 
+Denoising 25% 
+Denoising 29% 
+Denoising 33% 
+Denoising 37% 
+Denoising 40% 
+Denoising 44% 
+Denoising 48% 
+Denoising 51% 
+Denoising 55% 
+Denoising 59% 
+Denoising 62% 
+Denoising 66% 
+Denoising 70% 
+Denoising 74% 
+Denoising 77% 
+Denoising 81% 
+Denoising 85% 
+Denoising 88% 
+Denoising 92% 
+Denoising 96% 
+Denoising 100% 
+  msec=111.996
+Saving output
+[OIDN] 降噪與轉換完成。
+[LocalWorker] 任務 41 完成並回傳至 Server。
+[Server] Tile 41: duplicate result discarded, already completed by the worker that reported first
+Message from debugger: killed

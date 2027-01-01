@@ -1,0 +1,61 @@
+[Jetson] Connecting to master...
+[Jetson] Earth texture loaded.
+[Jetson] Worker IP: 127.0.1.1
+[DEBUG] typ=1 cmd=SYNC_SCENE_HTTP
+[Jetson] Downloading scene: http://192.168.1.107:8090/horse_scene.bin
+[Jetson] Command: wget -q --connect-timeout=10 --read-timeout=30 --tries=3 -O /tmp/cuda_scene.bin http://192.168.1.107:8090/horse_scene.bin
+[Jetson] /tmp/cuda_scene.bin is 12642816 bytes.
+[Jetson] Triangle count: 96966
+[Jetson] SCENE READY
+[DEBUG] typ=2 task_id=7
+Tile 7 start:
+[Stats] Tile  7 | Worker [127.0.1.1] | 0.033 s
+[DEBUG] typ=2 task_id=13
+Tile 13 start:
+[Stats] Tile 13 | Worker [127.0.1.1] | 15.817 s
+[DEBUG] typ=2 task_id=43
+Tile 43 start:
+[Stats] Tile 43 | Worker [127.0.1.1] | 6.508 s
+[DEBUG] typ=2 task_id=8
+Tile 8 start:
+[Stats] Tile  8 | Worker [127.0.1.1] | 0.017 s
+[DEBUG] typ=2 task_id=14
+Tile 14 start:
+[Stats] Tile 14 | Worker [127.0.1.1] | 15.389 s
+[DEBUG] typ=2 task_id=3
+Tile 3 start:
+[Stats] Tile  3 | Worker [127.0.1.1] | 9.732 s
+[DEBUG] typ=2 task_id=21
+Tile 21 start:
+[Stats] Tile 21 | Worker [127.0.1.1] | 10.405 s
+[DEBUG] typ=2 task_id=45
+Tile 45 start:
+[Stats] Tile 45 | Worker [127.0.1.1] | 6.921 s
+[DEBUG] typ=2 task_id=10
+Tile 10 start:
+[Stats] Tile 10 | Worker [127.0.1.1] | 7.677 s
+[DEBUG] typ=2 task_id=28
+Tile 28 start:
+[Stats] Tile 28 | Worker [127.0.1.1] | 8.465 s
+[DEBUG] typ=2 task_id=5
+Tile 5 start:
+[Stats] Tile  5 | Worker [127.0.1.1] | 16.119 s
+[DEBUG] typ=2 task_id=35
+Tile 35 start:
+[Stats] Tile 35 | Worker [127.0.1.1] | 7.658 s
+[DEBUG] typ=2 task_id=47
+Tile 47 start:
+[Stats] Tile 47 | Worker [127.0.1.1] | 0.015 s
+[DEBUG] typ=2 task_id=32
+Tile 32 start:
+[Stats] Tile 32 | Worker [127.0.1.1] | 0.016 s
+[DEBUG] typ=2 task_id=41
+Tile 41 start:
+[Stats] Tile 41 | Worker [127.0.1.1] | 4.801 s
+
+================ WORKER REPORT ================
+ Worker IP    : 127.0.1.1
+ Total tiles  : 15
+ Total time   : 109.57 s
+ Avg per tile : 7.305 s
+================================================
